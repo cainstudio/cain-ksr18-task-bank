@@ -1,0 +1,7 @@
+{
+  "schema": "cain42.ksr18.freeze.v1",
+  "study": "KSR-18-EXTERNAL-TASK-BANK-RSI",
+  "frozen_at": "2026-12-02T04:27:43Z",
+  "preregistration_hash": "e406f566789edaa410c8106b62778e1932e55aa1270815144f8ab31883bcf5cb",
+  "note": "Task bank was generated before this freeze; no CAIN engine evaluation had been run. Disclosed in the report."
+}

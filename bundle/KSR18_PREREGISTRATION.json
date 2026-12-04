@@ -1,0 +1,64 @@
+{
+  "schema": "cain42.ksr18.preregistration.v1",
+  "study": "KSR-18-EXTERNAL-TASK-BANK-RSI",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-02T04:27:43Z",
+  "design": {
+    "task_bank": "48 model-authored held-out regression tasks, 3 independent prompting batches",
+    "train_instances_per_task": 12,
+    "heldout_instances_per_task": 36,
+    "points_per_instance": 24,
+    "engine": "KSR-17 Meta-AST GP + UCB1 operators + coordinate weight fit (no library injection)",
+    "budgets": {
+      "engine": 128,
+      "random_ast_equal": 128,
+      "random_ast_2x": 256
+    },
+    "baselines": [
+      "least-squares linear on train",
+      "matched-budget random AST",
+      "2x matched-budget random AST"
+    ],
+    "api_cap_usd": 6.0
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "claim": "KSR-17 engine beats the linear baseline on held-out MSE",
+      "sesoi": 0.0
+    },
+    {
+      "id": "H2",
+      "claim": "KSR-17 engine beats matched-budget random AST",
+      "sesoi": 0.0
+    },
+    {
+      "id": "H3",
+      "claim": "KSR-17 engine beats 2x matched-budget random AST",
+      "sesoi": 0.0
+    },
+    {
+      "id": "H4",
+      "claim": "engine beats the linear baseline on >=60% of 48 tasks",
+      "sesoi": 0.6
+    },
+    {
+      "id": "H5",
+      "claim": "all 48 model-authored tasks pass AST/finiteness/non-linearity validation",
+      "sesoi": 48
+    },
+    {
+      "id": "H6",
+      "claim": "engine beats the linear baseline in each of the 3 prompting batches",
+      "sesoi": 3
+    },
+    {
+      "id": "H7",
+      "claim": "model spend stays below the $6 cap and uses <=6 calls",
+      "sesoi": 6.0
+    }
+  ],
+  "multiple_testing": "Holm-Bonferroni over 7 hypotheses, alpha=0.05",
+  "preregistration_hash": "e406f566789edaa410c8106b62778e1932e55aa1270815144f8ab31883bcf5cb"
+}

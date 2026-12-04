@@ -1,0 +1,7 @@
+{
+  "algorithm": "Ed25519",
+  "bundle": "ksr18-external-task-bank-2026-12-02",
+  "merkle_root": "a1d6e33bbac828de7d6848d280efe856cdc48bb7320b09c0eac9371aa99735da",
+  "pubkey_hex": "d865db8f2725f443b4b0490ba7476216fd227359bcd281f8c45292cb02d514dd",
+  "signature_hex": "79607656d4ca655152f986e9b41379f1c144cc7e4b8cf6b082ad899e00f863dc6e74f668eadbf22aa3a1dafffc59035fde74a31b1ebb308497e5b00656c15007"
+}

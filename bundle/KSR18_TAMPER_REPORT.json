@@ -1,0 +1,78 @@
+{
+  "schema": "cain42.ksr18.tamper.v1",
+  "total_mutations": 8,
+  "rejected": 8,
+  "all_rejected": true,
+  "results": [
+    {
+      "mutation": "M01_RAW_REPORT_MEAN",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "C02_MANIFEST_HASHES",
+        "C06_ROW_AGGREGATES"
+      ]
+    },
+    {
+      "mutation": "M02_RAW_ROW_WINS",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "C02_MANIFEST_HASHES",
+        "C06_ROW_AGGREGATES",
+        "C07_HOLM_RECOMPUTE"
+      ]
+    },
+    {
+      "mutation": "M03_RAW_HYP_STATUS",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "C02_MANIFEST_HASHES",
+        "C07_HOLM_RECOMPUTE"
+      ]
+    },
+    {
+      "mutation": "M04_RAW_COST",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "C02_MANIFEST_HASHES",
+        "C07_HOLM_RECOMPUTE"
+      ]
+    },
+    {
+      "mutation": "M05_RESIGNED_REPORT_MEAN",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C06_ROW_AGGREGATES"
+      ]
+    },
+    {
+      "mutation": "M06_RESIGNED_ROW_WINS",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C06_ROW_AGGREGATES",
+        "C07_HOLM_RECOMPUTE"
+      ]
+    },
+    {
+      "mutation": "M07_RESIGNED_HYP_STATUS",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C07_HOLM_RECOMPUTE"
+      ]
+    },
+    {
+      "mutation": "M08_RESIGNED_DROP_ROWS",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C01_REQUIRED_FILES"
+      ]
+    }
+  ]
+}

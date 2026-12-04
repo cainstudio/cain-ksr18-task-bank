@@ -1,0 +1,105 @@
+{
+  "schema": "cain42.ksr18.report.v1",
+  "study": "KSR-18-EXTERNAL-TASK-BANK-RSI",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T04:44:14Z",
+  "bundle_name": "ksr18-external-task-bank-2026-12-02",
+  "external_reproductions_completed": 0,
+  "external_reproduction_status": "EXTERNAL_REPRODUCTION_PENDING",
+  "cost_usd": 0.125766,
+  "model_calls": 3,
+  "preregistration_hash": "e406f566789edaa410c8106b62778e1932e55aa1270815144f8ab31883bcf5cb",
+  "task_bank": {
+    "total": 48,
+    "validated": 48,
+    "batches": 3,
+    "model": "claude-sonnet-5-5",
+    "rejected": 0
+  },
+  "results": {
+    "linear": {
+      "wins": 45,
+      "losses": 3,
+      "p_raw": 6.562927978848165e-11,
+      "label": "engine vs linear"
+    },
+    "random_128": {
+      "wins": 47,
+      "losses": 1,
+      "p_raw": 1.7408297026122455e-13,
+      "label": "engine vs random 128"
+    },
+    "random_256": {
+      "wins": 47,
+      "losses": 1,
+      "p_raw": 1.7408297026122455e-13,
+      "label": "engine vs random 256"
+    },
+    "batch_wins_linear": {
+      "1": 14,
+      "2": 15,
+      "3": 16
+    },
+    "batch_losses_linear": {
+      "1": 2,
+      "2": 1,
+      "3": 0
+    },
+    "mean_engine_score": -7.602222481153996,
+    "mean_linear_score": -11.483342815008983,
+    "mean_random_score": -16.1630174262543,
+    "mean_random_2x_score": -14.845427245309613,
+    "engine_win_rate_linear": 0.9375
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "raw_p": 6.562927978848165e-11,
+      "holm_p": 0.0,
+      "status": "SUPPORTED"
+    },
+    {
+      "id": "H2",
+      "raw_p": 1.7408297026122455e-13,
+      "holm_p": 0.0,
+      "status": "SUPPORTED"
+    },
+    {
+      "id": "H3",
+      "raw_p": 1.7408297026122455e-13,
+      "holm_p": 0.0,
+      "status": "SUPPORTED"
+    },
+    {
+      "id": "H4",
+      "raw_p": 0.0,
+      "holm_p": 0.0,
+      "status": "SUPPORTED"
+    },
+    {
+      "id": "H5",
+      "raw_p": 0.0,
+      "holm_p": 0.0,
+      "status": "SUPPORTED"
+    },
+    {
+      "id": "H6",
+      "raw_p": 0.0,
+      "holm_p": 0.0,
+      "status": "SUPPORTED"
+    },
+    {
+      "id": "H7",
+      "raw_p": 0.0,
+      "holm_p": 0.0,
+      "status": "SUPPORTED"
+    }
+  ],
+  "hypotheses_summary": {
+    "total": 7,
+    "supported": 7,
+    "not_supported": 0
+  },
+  "api_cap_usd": 6.0
+}

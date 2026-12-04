@@ -1,0 +1,467 @@
+{
+  "tasks": [
+    {
+      "name": "sin_prod_cos_diff",
+      "description": "Sine of a product plus a cosine of a difference",
+      "expr": "sin(x0*x1) + 0.5*cos(x2 - x3)",
+      "variance": 0.637291,
+      "linear_r2": 0.017193,
+      "live_vars": 4,
+      "source_hash": "5361ef92cc2e7f0d"
+    },
+    {
+      "name": "tanh_gate_gaussian",
+      "description": "Saturating interaction damped by a Gaussian envelope",
+      "expr": "tanh(x0 + x1*x2) * exp(-0.2*x3**2)",
+      "variance": 0.360111,
+      "linear_r2": 0.218328,
+      "live_vars": 4,
+      "source_hash": "e8fb11cb4d5f0de4"
+    },
+    {
+      "name": "rational_plus_abs",
+      "description": "Product over a quadratic denominator plus an absolute value",
+      "expr": "x0*x1/(1 + x2**2) + abs(x3)",
+      "variance": 3.067483,
+      "linear_r2": 0.004085,
+      "live_vars": 4,
+      "source_hash": "27abd70ab3f5ee10"
+    },
+    {
+      "name": "log_radius_minus_sin",
+      "description": "Log of a squared radius minus a sine-weighted term",
+      "expr": "log(1 + x0**2 + x1**2) - sin(x2)*x3",
+      "variance": 2.159425,
+      "linear_r2": 0.019704,
+      "live_vars": 4,
+      "source_hash": "23b2f808df2ebdc3"
+    },
+    {
+      "name": "sqrt_tanh_quad",
+      "description": "Square-root scaling times a tanh difference plus a quadratic",
+      "expr": "sqrt(1 + x0**2) * tanh(x1 - x2) + x3**2/4",
+      "variance": 3.498705,
+      "linear_r2": 0.664589,
+      "live_vars": 4,
+      "source_hash": "67de46d5f01432a3"
+    },
+    {
+      "name": "max_min_product",
+      "description": "Product of a max and a min",
+      "expr": "max(x0, x1) * min(x2, x3)",
+      "variance": 8.25158,
+      "linear_r2": 0.405847,
+      "live_vars": 2,
+      "source_hash": "156efb0fa2c36931"
+    },
+    {
+      "name": "piecewise_compare",
+      "description": "Branch on x2 versus x3 between a product and a quadratic form",
+      "expr": "(x0*x1 if x2 > x3 else x0 - x1**2)",
+      "variance": 12.905674,
+      "linear_r2": 0.187558,
+      "live_vars": 2,
+      "source_hash": "806e4ba09906a46e"
+    },
+    {
+      "name": "gaussian_cos_cubic",
+      "description": "Gaussian envelope times a cosine plus a cubic term",
+      "expr": "exp(-(x0**2 + x1**2)/4) * cos(2*x2) + 0.3*x3**3",
+      "variance": 9.878319,
+      "linear_r2": 0.826219,
+      "live_vars": 4,
+      "source_hash": "11b7cc2859ac567c"
+    },
+    {
+      "name": "floor_sin_mix",
+      "description": "Floor step in x0 plus a sine interaction",
+      "expr": "floor(x0) + sin(x1*x3) * x2",
+      "variance": 4.312764,
+      "linear_r2": 0.631311,
+      "live_vars": 3,
+      "source_hash": "d375763c39d242af"
+    },
+    {
+      "name": "abs_products",
+      "description": "Product of absolute values minus a bilinear term",
+      "expr": "abs(x0 - x1) * abs(x2 + x3) - x0*x3",
+      "variance": 31.647615,
+      "linear_r2": 0.020502,
+      "live_vars": 4,
+      "source_hash": "4373498a5b3a3354"
+    },
+    {
+      "name": "poly_over_cos",
+      "description": "Cubic-like polynomial terms with a cosine-modulated denominator",
+      "expr": "x0**2*x1 - x2**2*x3/(2 + cos(x0))",
+      "variance": 66.239318,
+      "linear_r2": 0.531248,
+      "live_vars": 4,
+      "source_hash": "25d49b2f54bb3725"
+    },
+    {
+      "name": "tanh_triple_sin_sq",
+      "description": "Tanh of a triple product plus a squared sine scaled by x0",
+      "expr": "tanh(x0*x1*x2) + sin(x3)**2 * x0",
+      "variance": 1.713239,
+      "linear_r2": 0.443477,
+      "live_vars": 4,
+      "source_hash": "6371860a0b609c29"
+    },
+    {
+      "name": "log_trig_scale",
+      "description": "Log of a shifted trig sum times a quadratic in x3",
+      "expr": "log(2 + sin(x0) + cos(x1)) * (x2 + x3**2)",
+      "variance": 11.575889,
+      "linear_r2": 0.161586,
+      "live_vars": 4,
+      "source_hash": "cfc7d6dfda3d3156"
+    },
+    {
+      "name": "sqrt_abs_cos",
+      "description": "Square root of an absolute product minus a cosine of a product",
+      "expr": "sqrt(abs(x0*x1) + 0.1) - cos(x2*x3)",
+      "variance": 0.906128,
+      "linear_r2": 0.016803,
+      "live_vars": 4,
+      "source_hash": "c2451cd881b5f341"
+    },
+    {
+      "name": "ratio_abs_sin",
+      "description": "Sum over an absolute-difference denominator plus a sine interaction",
+      "expr": "(x0 + x1)/(1 + abs(x2 - x3)) + sin(x0*x2)",
+      "variance": 1.519933,
+      "linear_r2": 0.556991,
+      "live_vars": 4,
+      "source_hash": "023572d2bdd082f2"
+    },
+    {
+      "name": "piecewise_sign_product",
+      "description": "Branch on the sign of x2*x3 between two nonlinear forms",
+      "expr": "(x0**2 + x1 if x2*x3 > 0 else sin(x0) - x1*x3)",
+      "variance": 11.208165,
+      "linear_r2": 0.10092,
+      "live_vars": 3,
+      "source_hash": "b21e497af72c8bed"
+    },
+    {
+      "name": "sign_gate_product",
+      "description": "Product interaction of x0 and x1 when x2 is positive, otherwise a sine plus x3 branch.",
+      "expr": "x0*x1 if x2 > 0 else sin(x0) + x3",
+      "variance": 5.319399,
+      "linear_r2": 0.160299,
+      "live_vars": 2,
+      "source_hash": "2a7732db2ca91c1b"
+    },
+    {
+      "name": "saturating_gain_switch",
+      "description": "A tanh-saturated x0 scales x1, plus an offset whose form switches at x3 = 0.5.",
+      "expr": "tanh(3*x0)*x1 + (x2 if x3 > 0.5 else -x2*x3)",
+      "variance": 7.906196,
+      "linear_r2": 0.546815,
+      "live_vars": 4,
+      "source_hash": "241c1eb5cc5745b7"
+    },
+    {
+      "name": "floor_staircase_modulation",
+      "description": "A staircase in x0 multiplies x1, plus an oscillating x2*x3 interaction.",
+      "expr": "floor(x0)*x1 + cos(x2*x3)",
+      "variance": 9.411107,
+      "linear_r2": 0.101406,
+      "live_vars": 2,
+      "source_hash": "6595abd64dc883de"
+    },
+    {
+      "name": "compare_switch_radial",
+      "description": "Regime set by whether x2 exceeds x3: a sqrt-of-product branch or a log-radial branch.",
+      "expr": "sqrt(abs(x0*x1)) if x2 > x3 else log(1 + x0*x0 + x1*x1)",
+      "variance": 0.49535,
+      "linear_r2": 0.123682,
+      "live_vars": 2,
+      "source_hash": "1cdcd15caaa9878e"
+    },
+    {
+      "name": "max_pair_with_slope_jump",
+      "description": "Maximum of two pairwise products, plus an x1 term whose slope jumps at x0 = 0.",
+      "expr": "max(x0*x2, x1*x3) + (1.5 if x0 > 0 else -0.5)*x1",
+      "variance": 10.464965,
+      "linear_r2": 0.090722,
+      "live_vars": 3,
+      "source_hash": "443e2ae40721c727"
+    },
+    {
+      "name": "gaussian_wave_vs_gap",
+      "description": "A Gaussian-windowed sine when x2+x3 is positive, otherwise an absolute-difference interaction.",
+      "expr": "exp(-x0*x0)*sin(3*x1) if x2 + x3 > 0 else abs(x1 - x2)*x3",
+      "variance": 8.523609,
+      "linear_r2": 0.408597,
+      "live_vars": 2,
+      "source_hash": "5ac3fc1df1922302"
+    },
+    {
+      "name": "selector_product",
+      "description": "Product of a max-like selection of x0,x1 and a min-like selection of x2,x3 using ternaries.",
+      "expr": "(x0 if x0 > x1 else x1)*(x2 if x2 < x3 else x3)",
+      "variance": 8.220841,
+      "linear_r2": 0.363392,
+      "live_vars": 2,
+      "source_hash": "1cbfc05ef1fe447f"
+    },
+    {
+      "name": "band_regime_switch",
+      "description": "A sin(x0*x1) base, plus a band-dependent term: x2*x3 when |x0|<1, otherwise x2 - x3^2.",
+      "expr": "sin(x0*x1) + (x2*x3 if abs(x0) < 1 else x2 - x3*x3)",
+      "variance": 13.484296,
+      "linear_r2": 0.111267,
+      "live_vars": 4,
+      "source_hash": "fb962f3590e69c48"
+    },
+    {
+      "name": "clipped_square_gate",
+      "description": "A clipped square of x0 multiplies a tanh interaction of x1 and x2, with a small x3 term.",
+      "expr": "min(x0*x0, 4)*tanh(x1*x2) + 0.3*x3",
+      "variance": 5.01563,
+      "linear_r2": 0.018443,
+      "live_vars": 4,
+      "source_hash": "03aae0a448045152"
+    },
+    {
+      "name": "log_magnitude_sign_flip",
+      "description": "A log magnitude of x0*x3 whose sign flips when x1 exceeds x2, plus an x1*x2 interaction.",
+      "expr": "log(1 + abs(x0*x3))*(1 if x1 > x2 else -1) + x1*x2",
+      "variance": 11.325545,
+      "linear_r2": 0.127839,
+      "live_vars": 4,
+      "source_hash": "72b7ce3a0fcdfd5d"
+    },
+    {
+      "name": "nested_quadrant_regimes",
+      "description": "Nested regimes: x0*x1 when x0>0 and x1>0, otherwise x2*x3 if x2<0, else a cosine of x0+x3.",
+      "expr": "(x0*x1 if x1 > 0 else (x2*x3 if x2 < 0 else cos(x0 + x3))) if x0 > 0 else (x2*x3 if x2 < 0 else cos(x0 + x3))",
+      "variance": 5.341159,
+      "linear_r2": 0.346028,
+      "live_vars": 2,
+      "source_hash": "3b2f7aa7980aac7d"
+    },
+    {
+      "name": "double_floor_lattice",
+      "description": "Lattice-like steps in x0 and x1, with the x1 step coupled to the x2*x3 interaction.",
+      "expr": "floor(2*x0) + floor(2*x1)*x2*x3",
+      "variance": 128.324998,
+      "linear_r2": 0.136218,
+      "live_vars": 3,
+      "source_hash": "0e5d5e3f974983a2"
+    },
+    {
+      "name": "polar_vs_cross_regime",
+      "description": "If x3 is nonnegative, a radial magnitude of (x0,x1) times cos(x2); otherwise a sqrt-product times a sine of the difference.",
+      "expr": "sqrt(x0*x0 + x1*x1)*cos(x2) if x3 >= 0 else sqrt(abs(x2*x3))*sin(x0 - x1)",
+      "variance": 2.128028,
+      "linear_r2": 0.010485,
+      "live_vars": 4,
+      "source_hash": "5cae5ddcee87054b"
+    },
+    {
+      "name": "triple_tanh_plus_branch",
+      "description": "A tanh of the triple product x0*x1*x2, plus a branch on the sign of x0 involving x3 and x1.",
+      "expr": "tanh(x0*x1*x2) + (abs(x3) if x0 > 0 else x3*x3*x1)",
+      "variance": 38.629448,
+      "linear_r2": 0.322433,
+      "live_vars": 4,
+      "source_hash": "9c636b932e5cc18c"
+    },
+    {
+      "name": "rational_vs_decay",
+      "description": "A rational interaction damped by x2 when x3 > x0, otherwise an exponentially decayed product.",
+      "expr": "(x0*x1)/(1 + x2*x2) if x3 > x0 else exp(-abs(x1))*x2*x3",
+      "variance": 1.889386,
+      "linear_r2": 0.052547,
+      "live_vars": 3,
+      "source_hash": "0a3c1604f5e7a1db"
+    },
+    {
+      "name": "trig_max_min_mix",
+      "description": "The max of two trig waves scales x2, plus the min of x3 and x0*x1.",
+      "expr": "max(sin(2*x0), cos(2*x1))*x2 + min(x3, x0*x1)",
+      "variance": 5.688767,
+      "linear_r2": 0.189473,
+      "live_vars": 4,
+      "source_hash": "bdf3e74de77d3b3e"
+    },
+    {
+      "name": "pendulum_energy",
+      "description": "Mechanical energy of a damped pendulum-like system: kinetic term plus gravitational potential scaled by mass factor.",
+      "expr": "0.5*x0*x0 + 9.81*x2*(1 - cos(x1)) + 0.1*x3",
+      "variance": 364.535552,
+      "linear_r2": 0.652204,
+      "live_vars": 4,
+      "source_hash": "c21b9527f7794786"
+    },
+    {
+      "name": "spring_quadratic_drag",
+      "description": "Net force from a linear spring and quadratic drag with signed velocity.",
+      "expr": "-x0*x1 - x2*x3*abs(x3)",
+      "variance": 48.147403,
+      "linear_r2": 0.022478,
+      "live_vars": 4,
+      "source_hash": "cb6234fe9391cc37"
+    },
+    {
+      "name": "saturated_controller",
+      "description": "Control effort from a saturating proportional-integral term minus a coupled derivative-like term.",
+      "expr": "tanh(1.5*x0 + 0.4*x1) - 0.3*x2*x3",
+      "variance": 1.616044,
+      "linear_r2": 0.448614,
+      "live_vars": 4,
+      "source_hash": "84549500be7680e8"
+    },
+    {
+      "name": "logistic_harvest",
+      "description": "Logistic population growth with environment-dependent carrying capacity and saturating harvest.",
+      "expr": "x0*x1*(1 - x0/(2 + x2*x2)) - 0.3*x3*x0/(1 + abs(x0))",
+      "variance": 15.338366,
+      "linear_r2": 0.141039,
+      "live_vars": 4,
+      "source_hash": "86815a35686ffdfe"
+    },
+    {
+      "name": "inhibited_enzyme_rate",
+      "description": "Michaelis-Menten reaction rate with an inhibitor whose effect is damped by a fourth factor.",
+      "expr": "2*abs(x0)*abs(x1)/((1 + abs(x1))*(1 + abs(x2)/(1 + x3*x3)))",
+      "variance": 0.733864,
+      "linear_r2": 0.013879,
+      "live_vars": 4,
+      "source_hash": "1a726edfef8e5e39"
+    },
+    {
+      "name": "hill_gene_expression",
+      "description": "Hill-type (n=2) gene expression with basal level and competitive repression.",
+      "expr": "x2 + x1*(x0*x0)/(1 + x0*x0 + x3*x3)",
+      "variance": 3.568776,
+      "linear_r2": 0.939734,
+      "live_vars": 4,
+      "source_hash": "bd249cc4d165f2d1"
+    },
+    {
+      "name": "cobb_douglas_cost",
+      "description": "Cobb-Douglas-style output with log-shifted inputs minus a quadratic-free interaction cost.",
+      "expr": "exp(0.3*log(1 + abs(x0)))*exp(0.7*log(1 + abs(x1))) - 0.2*x2*x3",
+      "variance": 0.827857,
+      "linear_r2": 0.037067,
+      "live_vars": 4,
+      "source_hash": "8a69204e49c9a0be"
+    },
+    {
+      "name": "leontief_utility",
+      "description": "Leontief complementary-goods utility plus a bounded interaction bonus.",
+      "expr": "min(x0, x1) + 0.5*tanh(x2*x3)",
+      "variance": 2.151169,
+      "linear_r2": 0.708889,
+      "live_vars": 3,
+      "source_hash": "a6c979e23b609568"
+    },
+    {
+      "name": "progressive_tax",
+      "description": "Tax with deduction-based base rate and a higher bracket above a threshold modulated by a factor.",
+      "expr": "0.1*max(x0 - abs(x1), 0.0) + (0.3*(x0 - x2)*(1 + tanh(x3)) if x0 > x2 else 0.0)",
+      "variance": 0.400243,
+      "linear_r2": 0.552603,
+      "live_vars": 4,
+      "source_hash": "c9997f387ae799bc"
+    },
+    {
+      "name": "wave_interference",
+      "description": "Two-wave interference pattern with Gaussian damping envelope.",
+      "expr": "(sin(2*x0 - x1*x2) + cos(x0*x3 + x1))*exp(-0.3*x3*x3)",
+      "variance": 0.337462,
+      "linear_r2": 0.038328,
+      "live_vars": 4,
+      "source_hash": "98efd0d111d3398d"
+    },
+    {
+      "name": "gaussian_diffusion",
+      "description": "Two-dimensional diffusion kernel with spreading governed by x2 and decay by x3.",
+      "expr": "exp(-(x0*x0 + x1*x1)/(1 + x2*x2))/sqrt(1 + x3*x3)",
+      "variance": 0.03413,
+      "linear_r2": 0.002199,
+      "live_vars": 4,
+      "source_hash": "7843fe151f0e10c5"
+    },
+    {
+      "name": "lotka_volterra_forced",
+      "description": "Prey growth rate with predation, self-crowding and periodic forcing.",
+      "expr": "x0*(1.1 - 0.4*x1) - 0.1*x2*x0*x0 + 0.2*sin(x3)",
+      "variance": 4.548901,
+      "linear_r2": 0.667995,
+      "live_vars": 4,
+      "source_hash": "ed24aae4c1c3af61"
+    },
+    {
+      "name": "holling_type2_predation",
+      "description": "Holling type II functional response with interference and predator mortality.",
+      "expr": "x1*abs(x0)/(1 + abs(x0) + 0.3*abs(x2)) - 0.2*x3*x1",
+      "variance": 0.92108,
+      "linear_r2": 0.472057,
+      "live_vars": 4,
+      "source_hash": "ee7b36ffc6b2c5b7"
+    },
+    {
+      "name": "rc_charging_ac",
+      "description": "RC charging response with time-constant depending on x2, modulated by phase x3.",
+      "expr": "x0*(1 - exp(-abs(x1)/(0.5 + x2*x2)))*cos(x3)",
+      "variance": 0.439819,
+      "linear_r2": 0.035471,
+      "live_vars": 4,
+      "source_hash": "72cc1ca321df46cc"
+    },
+    {
+      "name": "quantized_control",
+      "description": "Quantized setpoint via floor plus saturating coupling and quadratic penalty.",
+      "expr": "0.25*floor(4*x0) + tanh(x1*x2) - 0.1*x3*x3",
+      "variance": 3.809468,
+      "linear_r2": 0.824144,
+      "live_vars": 4,
+      "source_hash": "f20456682d4616ca"
+    },
+    {
+      "name": "projectile_range_drag",
+      "description": "Projectile range with launch angle, exponential drag attenuation and a logarithmic wind correction.",
+      "expr": "x0*x0*sin(2*x1)/9.81*exp(-0.1*abs(x2)) + 0.2*log(1 + x3*x3)",
+      "variance": 0.067388,
+      "linear_r2": 0.10204,
+      "live_vars": 4,
+      "source_hash": "48a4c0bfaba4ec90"
+    }
+  ],
+  "rejected": [],
+  "calls": [
+    {
+      "batch": "batch1",
+      "usage": {
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 298,
+        "output_tokens": 1968,
+        "estimated_usd": 0.030414
+      }
+    },
+    {
+      "batch": "batch2",
+      "usage": {
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 204,
+        "output_tokens": 2854,
+        "estimated_usd": 0.043422
+      }
+    },
+    {
+      "batch": "batch3",
+      "usage": {
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 200,
+        "output_tokens": 3422,
+        "estimated_usd": 0.05193
+      }
+    }
+  ],
+  "estimated_usd": 0.125766
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "cain42.ksr18.manifest.v1",
+  "study": "KSR-18-EXTERNAL-TASK-BANK-RSI",
+  "bundle": "ksr18-external-task-bank-2026-12-02",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T04:47:31Z",
+  "file_count": 8,
+  "files": {
+    "KSR18_FREEZE.json": "74506846548b4a0be41783ce0023ddd03aa5fa917db6a584a1540c478dd9c620",
+    "KSR18_MODEL_TASKS.json": "d6dbb36fd2d5294866bedeb6e86a90cbc6802046c70c002fcc26f415de6ba604",
+    "KSR18_PREREGISTRATION.json": "dc3c93f41a38915957f3c39b6212e240f6f4329c1cfc6b89cd7d15ad3d4016c5",
+    "KSR18_REPORT.json": "dc2e58d241a1f77e02435f62dad825b83690c62359f0fc718b3946b4154dc424",
+    "KSR18_ROWS.json": "fe5bed5bc90ec04c01e72e16c3aa8182abe9025f408c6640a4f0996047822578",
+    "KSR18_TAMPER_REPORT.json": "bc55581bfd1731a1a6ca0559be1eff472edb35a0dc1c03d427f2192e482bded8",
+    "PUBKEY.hex": "1cb1e934e274848d97865f7a183a9d700e3a8ccc0dac4f3c225868393a2c9411",
+    "verify_ksr18_offline.py": "0fe47045e81404f28a26dd2ccf9e0cabbf64fb96639ef69d924f76c6a21b441a"
+  }
+}
